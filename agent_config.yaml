@@ -1,0 +1,14 @@
+mcp_servers:
+  linear:
+    headers:
+      Authorization: Bearer $LINEAR_API_KEY
+    transport: streamable_http
+    url: https://mcp.linear.app/mcp
+model:
+  api_key: $OPENROUTER_API_KEY
+  max_tokens: 128000
+  name: qwen/qwen3.5-397b-a17b
+  temperature: 0.5
+  url: https://openrouter.ai/api/v1
+system_prompt: You are a helpful assistant
+tool_prompt_hints: {}
